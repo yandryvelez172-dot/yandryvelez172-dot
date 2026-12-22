@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Yandry Vélez 👋
+# Hi, I'm Yandry Vélez 
 
 **Software Engineering Student · Universidad de las Fuerzas Armadas (ESPE)**  
 Quito, Ecuador 🇪🇨
@@ -12,7 +12,7 @@ Quito, Ecuador 🇪🇨
 
 ---
 
-### 👋 About Me
+###  About Me
 
 I'm a Software Engineering student focused on building practical, clean, and well-structured desktop and web applications. I care about solid object-oriented design, maintainable code, and organized database architecture.
 
