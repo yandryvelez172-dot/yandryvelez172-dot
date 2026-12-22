@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Yandry Vélez 
+# Hi, I'm Yandry Vélez
 
 **Software Engineering Student · Universidad de las Fuerzas Armadas (ESPE)**  
 Quito, Ecuador 🇪🇨
@@ -12,7 +12,7 @@ Quito, Ecuador 🇪🇨
 
 ---
 
-###  About Me
+### About Me
 
 I'm a Software Engineering student focused on building practical, clean, and well-structured desktop and web applications. I care about solid object-oriented design, maintainable code, and organized database architecture.
 
@@ -41,6 +41,6 @@ I'm always open to learning new technologies, collaborating with others, and gai
 ---
 
 <div align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=yandryvelez172-dot&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=c9d1d9&icon_color=58a6ff" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=yandryvelez172-dot&show_icons=true&hide_rank=true&count_private=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=c9d1d9&icon_color=58a6ff" />
   <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yandryvelez172-dot&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=c9d1d9" />
 </div>
